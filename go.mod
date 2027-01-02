@@ -1,11 +1,11 @@
 module github.com/mpolden/unp
 
-go 1.21
+go 1.22
 
 require (
 	github.com/mattn/go-isatty v0.0.24
 	github.com/mpolden/sfv v0.9.0
-	github.com/nwaples/rardecode/v2 v2.4.6
+	github.com/nwaples/rardecode/v2 v2.4.7
 	github.com/rjeczalik/notify v0.9.3
 )
 
